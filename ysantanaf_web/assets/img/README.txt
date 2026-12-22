@@ -1,1 +1,0 @@
-Sube aquí prof_pic.jpg (foto cuadrada, ~600x600).

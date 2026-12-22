@@ -1,1 +1,0 @@
-Sube aquí CV_YeraySF_2026.pdf (versión pública, sin teléfono ni datos de referees).
