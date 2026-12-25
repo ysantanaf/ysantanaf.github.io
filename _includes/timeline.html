@@ -1,0 +1,3 @@
+<dl class="timeline">
+{% for i in include.items %}<div><dt>{% include tr.html v=i.when %}</dt><dd><strong>{% include tr.html v=i.what %}</strong><span>{% include tr.html v=i.where %}</span></dd></div>
+{% endfor %}</dl>

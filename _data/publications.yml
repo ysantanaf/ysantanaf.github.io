@@ -23,7 +23,7 @@
   status: Under review
   selected: false
   doi: ''
-- title: 'Reviews and syntheses: Abrupt ocean biogeochemical change under human-made climatic forcing -- warming, acidification, and deoxygenation'
+- title: 'Reviews and syntheses: Abrupt ocean biogeochemical change under human-made climatic forcing – warming, acidification, and deoxygenation'
   authors: Heinze, C., Santana-Falcón, Y., et al.
   journal: Biogeosciences
   year: 2026
@@ -56,13 +56,13 @@
   selected: false
   doi: ''
 - title: Comparing in situ and satellite-derived primary production estimates in the Canary Current upwelling region
-  authors: Hernández-Hernández, N., Santana-Falcón, Y., Montero, M. F., Benavides, M., Delgado-Huertas, A., {\'A}lvarez-Salgado, X. A., Land, P., Arístegui, J.
+  authors: Hernández-Hernández, N., Santana-Falcón, Y., Montero, M. F., Benavides, M., Delgado-Huertas, A., Álvarez-Salgado, X. A., Land, P., Arístegui, J.
   journal: Journal of Marine Systems
   year: 2025
   detail: vol. 251, 104109
   status: ''
   selected: false
-  doi: ''
+  doi: 10.1016/j.jmarsys.2025.104109
 - title: Harnessing marine open data science
   authors: Martin, P. E., Holmes, E. E., Mayorga, E., Santana-Falcón, Y., Wagner, G. L., et al.
   journal: Oceanography
@@ -70,7 +70,7 @@
   detail: vol. 38
   status: ''
   selected: false
-  doi: ''
+  doi: 10.5670/oceanog.2025.121
 - title: Assessing the time of emergence of marine ecosystems from global to local scales using IPSL-CM6A-LR/APECOSM climate-to-fish ensemble simulations
   authors: Barrier, N., Maury, O., Séférian, R., Santana-Falcón, Y., Tidd, A., Lengaigne, M.
   journal: Earth's Future
@@ -78,7 +78,7 @@
   detail: vol. 13, e2024EF004736
   status: ''
   selected: false
-  doi: ''
+  doi: 10.1029/2024EF004736
 - title: Description and evaluation of the CNRM-Cerfacs climate prediction system (C3PS)
   authors: Sánchez, E., Séférian, R., Batté, L., Cassou, C., Dewitte, B., Moine, M. P., Prodhomme, C., Santana-Falcón, Y., Terray, L., Voldoire, A.
   journal: Journal of Advances in Modeling Earth Systems
@@ -86,7 +86,7 @@
   detail: vol. 16, e2023MS004193
   status: ''
   selected: false
-  doi: ''
+  doi: 10.1029/2023MS004193
 - title: Toward a less habitable ocean
   authors: Santana-Falcón, Y.
   journal: Earth's Future
@@ -94,15 +94,15 @@
   detail: vol. 12, e2024EF004879
   status: ''
   selected: false
-  doi: ''
+  doi: 10.1029/2024EF004879
 - title: Climatic controls on metabolic constraints in the ocean
   authors: Mongwe, N. P., Long, M., Ito, T., Deutsch, C., Santana-Falcón, Y.
   journal: Biogeosciences
   year: 2024
-  detail: vol. 21, 3477--3490
+  detail: vol. 21, 3477–3490
   status: ''
   selected: false
-  doi: ''
+  doi: 10.5194/bg-21-3477-2024
 - title: Physical inconsistencies in the representation of the ocean heat-carbon nexus in simple climate models
   authors: Séférian, R., Bossy, T., Gasser, T., Nichols, Z., Dorheim, K., Su, X., Tsutsui, J., Santana-Falcón, Y.
   journal: Communications Earth & Environment
@@ -110,15 +110,15 @@
   detail: vol. 5, 294
   status: ''
   selected: false
-  doi: ''
+  doi: 10.1038/s43247-024-01464-x
 - title: Carbon cycle feedbacks in an idealized and a scenario simulation of negative emissions in CMIP6 Earth system models
   authors: Asaadi, A., Schwinger, J., Lee, H., Tjiputra, J., Arora, V., Séférian, R., Liddicoat, S., Hajima, T., Santana-Falcón, Y., Jones, C. D.
   journal: Biogeosciences
   year: 2024
-  detail: vol. 21, 411--435
+  detail: vol. 21, 411–435
   status: ''
   selected: false
-  doi: ''
+  doi: 10.5194/bg-21-411-2024
 - title: Irreversible loss in marine ecosystem habitability after a temperature overshoot
   authors: Santana-Falcón, Y., Yamamoto, A., Lenton, A., Jones, C. D., Burger, F. A., John, J. G., Tjiputra, J., Schwinger, J., Kawamiya, M., Frölicher, T. L., Ziehn, T., Séférian, R.
   journal: Communications Earth & Environment
@@ -126,7 +126,7 @@
   detail: vol. 4, 343
   status: ''
   selected: true
-  doi: ''
+  doi: 10.1038/s43247-023-01002-1
 - title: Global surface ocean acidification indicators from 1750 to 2100
   authors: Jiang, L.-Q., Dunne, J., Carter, B. R., Tjiputra, J. F., Terhaar, J., Sharp, J. D., Olsen, A., Alin, S., Bakker, D. C. E., Feely, R. A., Gattuso, J.-P., Santana-Falcón, Y., Ziehn, T., et al.
   journal: Journal of Advances in Modeling Earth Systems
@@ -134,15 +134,15 @@
   detail: e2022MS003563
   status: ''
   selected: false
-  doi: ''
+  doi: 10.1029/2022MS003563
 - title: Climate change impacts the vertical structure of marine ecosystem thermal ranges
   authors: Santana-Falcón, Y., Séférian, R.
   journal: Nature Climate Change
   year: 2022
-  detail: vol. 12, 935--942
+  detail: vol. 12, 935–942
   status: ''
   selected: true
-  doi: ''
+  doi: 10.1038/s41558-022-01476-5
 - title: Short-term spatiotemporal variability in picoplankton induced by a submesoscale front south of Gran Canaria (Canary Islands)
   authors: Hernández-Hernández, N., Santana-Falcón, Y., Estrada-Allis, S., Arístegui, J.
   journal: Frontiers in Marine Science
@@ -150,31 +150,31 @@
   detail: vol. 8, 592703
   status: ''
   selected: false
-  doi: ''
+  doi: 10.3389/fmars.2021.592703
 - title: Tracking improvement in simulated marine biogeochemistry between CMIP5 and CMIP6
   authors: Séférian, R., Berthet, S., Yool, A., Santana-Falcón, Y., Yamamoto, A., et al.
   journal: Current Climate Change Reports
   year: 2020
-  detail: vol. 6, 95--119
+  detail: vol. 6, 95–119
   status: ''
   selected: false
-  doi: ''
+  doi: 10.1007/s40641-020-00160-0
 - title: Twenty-first century ocean warming, acidification, deoxygenation, and upper ocean nutrient decline from CMIP6 model projections
   authors: Kwiatkowski, L., Torres, O., Bopp, L., Santana-Falcón, Y., Ziehn, T., et al.
   journal: Biogeosciences
   year: 2020
-  detail: vol. 17, 1--32
+  detail: vol. 17, 1–32
   status: ''
   selected: false
-  doi: ''
+  doi: 10.5194/bg-17-3439-2020
 - title: Assimilation of chlorophyll data into a stochastic ensemble simulation for the North Atlantic Ocean
   authors: Santana-Falcón, Y., Brankart, J.-M., Brasseur, P., Garnier, F.
   journal: Ocean Science
   year: 2020
-  detail: vol. 16, 1297--1315
+  detail: vol. 16, 1297–1315
   status: ''
   selected: false
-  doi: ''
+  doi: 10.5194/os-16-1297-2020
 - title: Offshore transport of organic carbon by upwelling filaments in the Canary Current System
   authors: Santana-Falcón, Y., Mason, E., Arístegui, J.
   journal: Progress in Oceanography
@@ -182,28 +182,28 @@
   detail: vol. 186
   status: ''
   selected: false
-  doi: ''
+  doi: 10.1016/j.pocean.2020.102322
 - title: 'Organic carbon budget for the eastern boundary of the North Atlantic subtropical gyre: major role of DOC in mesopelagic respiration'
-  authors: Santana-Falcón, Y., {\'A}lvarez-Salgado, X. A., Pérez-Rodríguez, M. D., Hernández-Guerra, A., Mason, E., Arístegui, J.
+  authors: Santana-Falcón, Y., Álvarez-Salgado, X. A., Pérez-Rodríguez, M. D., Hernández-Guerra, A., Mason, E., Arístegui, J.
   journal: Scientific Reports
   year: 2017
   detail: vol. 7, 10129
   status: ''
   selected: false
-  doi: ''
+  doi: 10.1038/s41598-017-10974-y
 - title: Coastal-offshore exchange of organic matter across the Cape Ghir filament (NW Africa) during moderate upwelling
-  authors: Santana-Falcón, Y., Benavides, M., Sangr{\`a}, P., Mason, E., Barton, E. D., Orbi, A., Arístegui, J.
+  authors: Santana-Falcón, Y., Benavides, M., Sangrà, P., Mason, E., Barton, E. D., Orbi, A., Arístegui, J.
   journal: Journal of Marine Systems
   year: 2016
-  detail: vol. 154, 233--242
+  detail: vol. 154, 233–242
   status: ''
   selected: false
-  doi: ''
+  doi: 10.1016/j.jmarsys.2015.10.008
 - title: Microbial uptake and regeneration of inorganic nitrogen off the coastal Namibian upwelling system
   authors: Benavides, M., Santana-Falcón, Y., Wasmund, N., Arístegui, J.
   journal: Journal of Marine Systems
   year: 2014
-  detail: vol. 140, 123--129
+  detail: vol. 140, 123–129
   status: ''
   selected: false
-  doi: ''
+  doi: 10.1016/j.jmarsys.2014.05.002

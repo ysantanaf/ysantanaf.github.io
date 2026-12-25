@@ -1,0 +1,47 @@
+# Un texto simple vale para todos los idiomas; con es/en/fr se traduce.
+experience:
+  - when: {es: 2024–hoy, en: 2024–present, fr: Depuis 2024}
+    what: {es: Distinguished Professor, en: Distinguished Professor, fr: Professeur distingué}
+    where: GOB-IOCAG, ULPGC
+  - when: 2022–2024
+    what: {es: Advanced Researcher, en: Advanced Researcher, fr: Chercheur confirmé}
+    where: CNRM, Météo-France (Toulouse)
+  - when: 2020–2022
+    what: {es: Postdoc, en: Postdoc, fr: Postdoctorat}
+    where: CNRM, Météo-France (Toulouse)
+  - when: 2017–2020
+    what: {es: Postdoc / Ingeniero científico, en: Postdoc / Scientific Engineer, fr: Postdoctorat / Ingénieur scientifique}
+    where: MEOM, CNRS–Université Grenoble Alpes
+  - when: 2012–2016
+    what: {es: PhD Fellow, en: PhD Fellow, fr: Doctorat}
+    where: IOCAG, ULPGC
+  - when: 2008–2009
+    what: {es: Assistant Researcher, en: Assistant Researcher, fr: Assistant de recherche}
+    where: Fisheries Research Services Marine Lab (Aberdeen)
+education:
+  - when: "2017"
+    what: {es: PhD en Oceanografía, en: PhD in Oceanography, fr: Doctorat en océanographie}
+    where: ULPGC
+  - when: "2012"
+    what: {es: Máster en Oceanografía, en: Master's in Oceanography, fr: Master en océanographie}
+    where: ULPGC
+  - when: "2008"
+    what: {es: Licenciatura en Ciencias del Mar, en: Bachelor's degree (Licenciatura) in Marine Sciences, fr: Licenciatura en sciences de la mer}
+    where: ULPGC
+  - when: "2006"
+    what: Erasmus
+    where: Università degli Studi di Genova
+skills:
+  - name: {es: Programación y datos, en: Programming and data, fr: Programmation et données}
+    items: Python, Matlab, bash, NetCDF, LaTeX
+  - name: {es: Modelos, en: Models, fr: Modèles}
+    items: ESMs, PISCES, NEMO, ROMS
+languages:
+  - name: {es: Español, en: Spanish, fr: Espagnol}
+    level: {es: nativo, en: native, fr: langue maternelle}
+  - name: {es: Inglés, en: English, fr: Anglais}
+    level: C1
+  - name: {es: Francés, en: French, fr: Français}
+    level: B2
+  - name: {es: Italiano, en: Italian, fr: Italien}
+    level: B2

@@ -1,12 +1,31 @@
 title: Yeray Santana-Falcón
-description: Oceanógrafo · Eventos extremos, cambio climático y meso/submesoscala
 url: "https://ysantanaf.github.io"
 baseurl: ""
 lang: es
+languages: [es, en, fr]
+email: yeray.santana@ulpgc.es
+cv_pdf: /assets/pdf/CV_YeraySF_2026.pdf
+profiles:
+  - {title: Google Scholar, url: "https://scholar.google.com/citations?user=6ss7BHsAAAAJ&hl=es"}
+  - {title: ORCID, url: "https://orcid.org/0000-0002-2627-1947"}
+  - {title: GitHub, url: "https://github.com/ysantanaf"}
+  - {title: LinkedIn, url: "https://www.linkedin.com/in/yeray-santana-falc%C3%B3n-675953183/"}
 markdown: kramdown
 exclude: [README.md, CLAUDE.md, AGENTS.md]
-nav:
-  - {title: Inicio, url: /}
-  - {title: Publicaciones, url: /publications/}
-  - {title: Proyectos, url: /projects/}
-  - {title: CV, url: /cv/}
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+defaults:
+  - scope: {path: ""}
+    values: {lang: es}
+  - scope: {path: "", type: projects}
+    values: {layout: project}
+  - scope: {path: en}
+    values: {lang: en}
+  - scope: {path: fr}
+    values: {lang: fr}
+  - scope: {path: _projects/en, type: projects}
+    values: {lang: en, permalink: "/en/projects/:name/"}
+  - scope: {path: _projects/fr, type: projects}
+    values: {lang: fr, permalink: "/fr/projects/:name/"}

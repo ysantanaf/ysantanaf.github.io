@@ -1,0 +1,47 @@
+---
+layout: default
+---
+{% include i18n.html %}
+<section class="hero">
+<div class="intro">
+<h1>{{ site.title }}</h1>
+<div class="role">{{ page.role | markdownify }}</div>
+{{ page.bio | markdownify }}
+<div class="links">
+<a class="btn primary" href="mailto:{{ site.email }}">{{ t.email }}</a>
+{% for l in site.profiles %}<a class="btn" href="{{ l.url }}">{{ l.title }}</a>
+{% endfor %}</div>
+</div>
+<div class="portrait">
+{% include eddies.svg %}
+<img src="{{ '/assets/img/yeray-640.jpg' | relative_url }}" width="640" height="640" alt="{{ t.portrait }}">
+</div>
+</section>
+
+<div class="split">
+<section>
+<h2>{{ t.career }}</h2>
+{{ content }}
+<p><a href="{{ pre | append: '/cv/' | relative_url }}">{{ t.full_cv }}</a></p>
+</section>
+<section>
+<h2>{{ t.news }}</h2>
+<ul class="news">
+{% for n in site.data.news %}<li><span class="when">{{ n.date }}</span> {% include tr.html v=n.text %}</li>
+{% endfor %}</ul>
+</section>
+</div>
+
+<section>
+<h2>{{ t.current_project }}</h2>
+{% assign originals = site.projects | where: "lang", site.lang %}{% assign current = originals | first %}
+{% include project-card.html project=current %}
+</section>
+
+<section>
+<h2>{{ t.selected }}</h2>
+<ul class="pubs">
+{% for p in site.data.publications %}{% if p.selected %}{% include publication.html pub=p year=true %}{% endif %}{% endfor %}
+</ul>
+<p><a class="btn" href="{{ pre | append: '/publications/' | relative_url }}">{{ t.all_pubs }}</a></p>
+</section>

@@ -1,0 +1,24 @@
+- title:
+    es: Eventos extremos y cambio climático
+    en: Extreme events and climate change
+    fr: Événements extrêmes et changement climatique
+  text:
+    es: Ondas de calor marinas, eventos compuestos y pérdida de habitabilidad del océano en proyecciones del sistema Tierra.
+    en: Marine heatwaves, compound events and loss of ocean habitability in Earth system projections.
+    fr: Vagues de chaleur marines, événements composés et perte d'habitabilité de l'océan dans les projections du système Terre.
+- title:
+    es: Meso y submesoscala
+    en: Mesoscale and submesoscale
+    fr: Mésoéchelle et sub-mésoéchelle
+  text:
+    es: Frentes, filamentos y su efecto sobre el transporte de carbono en el sistema de afloramiento de Canarias.
+    en: Fronts, filaments and their effect on carbon transport in the Canary upwelling system.
+    fr: Fronts, filaments et leur effet sur le transport de carbone dans le système d'upwelling des Canaries.
+- title:
+    es: Modelización biogeoquímica
+    en: Biogeochemical modelling
+    fr: Modélisation biogéochimique
+  text:
+    es: Modelos acoplados físico-biogeoquímicos (PISCES, NEMO, ROMS), asimilación de datos y evaluación de modelos CMIP6.
+    en: Coupled physical–biogeochemical models (PISCES, NEMO, ROMS), data assimilation and evaluation of CMIP6 models.
+    fr: Modèles couplés physique-biogéochimie (PISCES, NEMO, ROMS), assimilation de données et évaluation des modèles CMIP6.

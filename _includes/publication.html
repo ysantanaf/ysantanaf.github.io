@@ -1,0 +1,5 @@
+{% assign p = include.pub %}{% assign first = p.authors | split: "," | first %}<li class="pub" data-first="{% if first == 'Santana-Falcón' %}1{% endif %}" data-review="{% if p.status != '' %}1{% endif %}">
+<h3>{% if p.doi != "" %}<a href="https://doi.org/{{ p.doi }}">{{ p.title | escape }}</a>{% else %}{{ p.title | escape }}{% endif %}</h3>
+<p class="authors">{{ p.authors | escape | replace: "Santana-Falcón, Y.", "<strong>Santana-Falcón, Y.</strong>" }}</p>
+<p class="venue"><em>{{ p.journal | escape }}</em>{% if include.year %} ({{ p.year }}){% endif %}{% if p.detail != "" %}, {{ p.detail | escape }}{% endif %}{% if p.status != "" %} <span class="status">{{ t.status[p.status] | default: p.status | escape }}</span>{% endif %}</p>
+</li>

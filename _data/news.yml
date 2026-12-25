@@ -1,4 +1,10 @@
 - date: 2026-12
-  text: Nueva web personal en marcha.
+  text:
+    es: Nueva web personal en marcha.
+    en: New personal website online.
+    fr: Nouveau site personnel en ligne.
 - date: 2025
-  text: Comienza el proyecto MASAGEH (AEI), del que soy IP.
+  text:
+    es: Comienza el proyecto MASAGEH (AEI), del que soy IP.
+    en: Start of the MASAGEH project (AEI), of which I am PI.
+    fr: Début du projet MASAGEH (AEI), dont je suis responsable scientifique.

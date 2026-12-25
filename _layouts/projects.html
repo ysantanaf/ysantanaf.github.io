@@ -1,0 +1,12 @@
+---
+layout: default
+---
+{% include i18n.html %}
+{{ content }}
+{% assign originals = site.projects | where: "lang", site.lang %}
+{% for o in originals %}{% include project-card.html project=o %}
+{% endfor %}
+<h2>{{ t.research }}</h2>
+<div class="cards">
+{% for r in site.data.research %}<article class="card"><h3>{% include tr.html v=r.title %}</h3><p>{% include tr.html v=r.text %}</p></article>
+{% endfor %}</div>

@@ -1,0 +1,26 @@
+---
+layout: default
+---
+{% include i18n.html %}
+{% comment %} El botón aparece solo cuando el PDF está subido. {% endcomment %}
+{% assign pdf = site.static_files | where: "path", site.cv_pdf | first %}
+{% if pdf %}<p><a class="btn primary" href="{{ site.cv_pdf | relative_url }}">{{ t.download }}</a></p>{% endif %}
+{{ content }}
+<h2>{{ t.experience }}</h2>
+{% include timeline.html items=site.data.cv.experience %}
+<h2>{{ t.education }}</h2>
+{% include timeline.html items=site.data.cv.education %}
+<div class="split">
+<section>
+<h2>{{ t.skills }}</h2>
+<dl class="facts">
+{% for s in site.data.cv.skills %}<div><dt>{% include tr.html v=s.name %}</dt><dd>{% include tr.html v=s.items %}</dd></div>
+{% endfor %}</dl>
+</section>
+<section>
+<h2>{{ t.languages }}</h2>
+<dl class="facts">
+{% for l in site.data.cv.languages %}<div><dt>{% include tr.html v=l.name %}</dt><dd>{% include tr.html v=l.level %}</dd></div>
+{% endfor %}</dl>
+</section>
+</div>
