@@ -3,7 +3,7 @@ layout: default
 title: Inicio
 ---
 <div class="hero">
-  <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Yeray Santana-Falcón">
+  <img src="{{ '/assets/img/Yeray_mirador_LaPalma.jpg' | relative_url }}" alt="Yeray Santana-Falcón">
   <div class="txt">
     <h1 style="border:0;margin-top:0">Yeray Santana-Falcón</h1>
     <p><strong>Profesor Distinguido</strong> · GOB-IOCAG, Universidad de Las Palmas de Gran Canaria</p>
