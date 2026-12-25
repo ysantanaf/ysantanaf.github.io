@@ -10,9 +10,9 @@ title: Inicio
     <p>Soy oceanógrafo (PhD, ULPGC 2017). Estudio eventos extremos marinos, impactos del cambio climático en el océano y estructuras a meso y submesoscala, combinando modelos acoplados físico-biogeoquímicos y del sistema Tierra (PISCES, NEMO, ROMS) con observaciones.</p>
     <div class="links">
       <a href="mailto:yeray.santana@ulpgc.es">Email</a>
-      <a href="https://github.com/yeraysf">GitHub</a>
+      <a href="https://github.com/ysantanaf">GitHub</a>
       <a href="https://scholar.google.com/">Google Scholar</a>
-      <a href="https://orcid.org/">ORCID</a>
+      <a href="https://orcid.org/0000-0002-2627-1947">ORCID</a>
     </div>
   </div>
 </div>
