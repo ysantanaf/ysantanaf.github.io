@@ -1,23 +1,46 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang }}">
+<html lang="{{ site.lang }}" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if page.title and page.url != "/" %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+{% capture title %}{% if page.title and page.url != "/" %}{{ page.title }} · {% endif %}{{ site.title }}{% endcapture %}
+<title>{{ title }}</title>
 <meta name="description" content="{{ site.description }}">
+<meta name="theme-color" content="#0f2130">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ site.description }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/img/yeray-640.jpg' | absolute_url }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+<script>
+/* Antes de pintar: oscuro por defecto, claro solo si se eligió antes. */
+document.documentElement.classList.add('js');
+try { if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (e) {}
+</script>
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+<script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
 </head>
 <body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
 <header class="top">
   <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-  <nav>
-  {% for item in site.nav %}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="active"{% endif %}>{{ item.title }}</a>{% endfor %}
+  <nav aria-label="Principal">
+  {% for item in site.nav %}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>{% endfor %}
   </nav>
+  <button class="theme" type="button" aria-label="Cambiar a modo claro">
+    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3 7 7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
 </header>
-<main>
+<main id="contenido">
 {% if page.url != "/" %}<h1>{{ page.title }}</h1>{% endif %}
 {{ content }}
 </main>
-<footer>© {{ "now" | date: "%Y" }} Yeray Santana-Falcón · GOB-IOCAG, ULPGC</footer>
+<footer>
+  <p>© {{ "now" | date: "%Y" }} Yeray Santana-Falcón. GOB-IOCAG, ULPGC.</p>
+  <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+</footer>
 </body>
 </html>
