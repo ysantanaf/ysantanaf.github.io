@@ -186,7 +186,7 @@ MASAGEH estudia la actividad de meso y submesoscala en el corredor entre La Gome
   <div style="display: flex; align-items: center; gap: 28px; flex-wrap: wrap; background: linear-gradient(135deg, #f0f7ff 0%, #e0f2fe 100%); padding: 28px; border-radius: 14px; border: 1px solid #bae6fd; margin-bottom: 32px;">
     <div style="flex: 0 0 170px; text-align: center; margin: 0 auto;">
       <!-- Sustituye src por la ruta donde guardes el logo de MASAGEH -->
-      <img src="/assets/images/masageh_logo.png" alt="Logo del proyecto MASAGEH" style="width: 100%; max-width: 170px; border-radius: 50%; box-shadow: 0 4px 12px rgba(14, 116, 144, 0.15);">
+      <img src="/assets/img/masageh_logo.png" alt="Logo del proyecto MASAGEH" style="width: 100%; max-width: 170px; border-radius: 50%; box-shadow: 0 4px 12px rgba(14, 116, 144, 0.15);">
     </div>
     <div style="flex: 1; min-width: 280px;">
       <span style="display: inline-block; background-color: #0284c7; color: #ffffff; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.05em; padding: 4px 10px; border-radius: 20px; text-transform: uppercase; margin-bottom: 10px;">
@@ -218,7 +218,7 @@ MASAGEH estudia la actividad de meso y submesoscala en el corredor entre La Gome
   <!-- FIGURA 1: ÁREA DE ESTUDIO / REMOLINO GARAJONAY -->
   <figure style="margin: 28px 0; text-align: center; background: #f8fafc; padding: 16px; border-radius: 10px; border: 1px solid #e2e8f0;">
     <!-- Sustituye src por la figura del mapa de clorofila / detección satelital (Diapositiva 4 o 14) -->
-    <img src="/assets/images/masageh-study-area.png" alt="Mapa de clorofila superficial y transectos de muestreo entre La Gomera y El Hierro" style="width: 100%; max-width: 720px; border-radius: 6px;">
+    <img src="/assets/img/masageh-study-area.png" alt="Mapa de clorofila superficial y transectos de muestreo entre La Gomera y El Hierro" style="width: 100%; max-width: 720px; border-radius: 6px;">
     <figcaption style="font-size: 0.88rem; color: #475569; margin-top: 10px; text-align: left;">
       <strong>Figura 1.</strong> Temperatura superficial, concentración superficial de Clorofila-<em>a</em>, y vorticidad relativa en el corredor La Gomera – El Hierro mostrando el intenso afloramiento local asociado al remolino ciclónico semi-estático.
     </figcaption>
@@ -283,7 +283,7 @@ MASAGEH estudia la actividad de meso y submesoscala en el corredor entre La Gome
   <!-- FIGURA 2: DETECCIÓN HISTÓRICA / RESULTADOS PRELIMINARES -->
   <figure style="margin: 28px 0; text-align: center; background: #f8fafc; padding: 16px; border-radius: 10px; border: 1px solid #e2e8f0;">
     <!-- Sustituye src por la figura de frecuencia mensual / detección satelital (Diapositiva 14) -->
-    <img src="/assets/images/masageh-climatology.png" alt="Frecuencia mensual de detección del remolino entre La Gomera y El Hierro" style="width: 100%; max-width: 720px; border-radius: 6px;">
+    <img src="/assets/img/masageh-climatology.png" alt="Frecuencia mensual de detección del remolino entre La Gomera y El Hierro" style="width: 100%; max-width: 720px; border-radius: 6px;">
     <figcaption style="font-size: 0.88rem; color: #475569; margin-top: 10px; text-align: left;">
       <strong>Figura 2.</strong> Climatología satelital (1998–2025) de detección del remolino ciclónico en el corredor La Gomera – El Hierro, mostrando una marcada estacionalidad con máxima probabilidad de ocurrencia entre julio y octubre (hasta el 50 % de los años en agosto).
     </figcaption>
