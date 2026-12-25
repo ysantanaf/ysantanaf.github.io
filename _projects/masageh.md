@@ -19,8 +19,169 @@ related:
 ---
 MASAGEH estudia la actividad de meso y submesoscala en el corredor entre La Gomera y El Hierro.
 
-<div style="font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #1e293b; line-height: 1.65; max-width: 900px; margin: 0 auto;">
+<style>
+  .masageh-wrapper {
+    --ms-text: #1e293b;
+    --ms-text-muted: #475569;
+    --ms-heading: #0c4a6e;
+    --ms-accent: #0284c7;
+    --ms-accent-sub: #0369a1;
+    --ms-hero-bg: linear-gradient(135deg, #f0f7ff 0%, #e0f2fe 100%);
+    --ms-hero-border: #bae6fd;
+    --ms-card-bg: #ffffff;
+    --ms-card-border: #cbd5e1;
+    --ms-box-bg: #f8fafc;
+    --ms-box-border: #e2e8f0;
 
+    font-family: inherit;
+    color: var(--ms-text);
+    line-height: 1.65;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  /* Adaptación automática a Modo Oscuro (sistema o botón de la plantilla web) */
+  @media (prefers-color-scheme: dark) {
+    .masageh-wrapper {
+      --ms-text: #e2e8f0;
+      --ms-text-muted: #94a3b8;
+      --ms-heading: #7dd3fc;
+      --ms-accent: #38bdf8;
+      --ms-accent-sub: #bae6fd;
+      --ms-hero-bg: linear-gradient(135deg, rgba(12, 74, 110, 0.45) 0%, rgba(15, 23, 42, 0.85) 100%);
+      --ms-hero-border: #0369a1;
+      --ms-card-bg: rgba(30, 41, 59, 0.65);
+      --ms-card-border: #334155;
+      --ms-box-bg: rgba(30, 41, 59, 0.45);
+      --ms-box-border: #334155;
+    }
+  }
+
+  html[data-theme="dark"] .masageh-wrapper,
+  body.dark .masageh-wrapper,
+  body.dark-mode .masageh-wrapper,
+  .dark .masageh-wrapper {
+    --ms-text: #e2e8f0;
+    --ms-text-muted: #94a3b8;
+    --ms-heading: #7dd3fc;
+    --ms-accent: #38bdf8;
+    --ms-accent-sub: #bae6fd;
+    --ms-hero-bg: linear-gradient(135deg, rgba(12, 74, 110, 0.45) 0%, rgba(15, 23, 42, 0.85) 100%);
+    --ms-hero-border: #0369a1;
+    --ms-card-bg: rgba(30, 41, 59, 0.65);
+    --ms-card-border: #334155;
+    --ms-box-bg: rgba(30, 41, 59, 0.45);
+    --ms-box-border: #334155;
+  }
+
+  .masageh-hero {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+    background: var(--ms-hero-bg);
+    padding: 28px;
+    border-radius: 14px;
+    border: 1px solid var(--ms-hero-border);
+    margin-bottom: 32px;
+  }
+
+  .masageh-badge {
+    display: inline-block;
+    background-color: #0284c7;
+    color: #ffffff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    padding: 4px 10px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+
+  .masageh-h2 {
+    margin: 0 0 8px 0;
+    color: var(--ms-heading);
+    font-size: 1.55rem;
+    line-height: 1.25;
+  }
+
+  .masageh-h3 {
+    color: var(--ms-heading);
+    border-bottom: 2px solid var(--ms-box-border);
+    padding-bottom: 6px;
+    margin-top: 32px;
+  }
+
+  .masageh-figure {
+    margin: 28px 0;
+    text-align: center;
+    background: var(--ms-box-bg);
+    padding: 16px;
+    border-radius: 10px;
+    border: 1px solid var(--ms-box-border);
+  }
+
+  .masageh-figcaption {
+    font-size: 0.88rem;
+    color: var(--ms-text-muted);
+    margin-top: 10px;
+    text-align: left;
+  }
+
+  .masageh-callout {
+    background-color: var(--ms-box-bg);
+    border-left: 4px solid var(--ms-accent);
+    padding: 16px 20px;
+    border-radius: 0 8px 8px 0;
+    margin: 24px 0;
+  }
+
+  .masageh-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin: 20px 0;
+  }
+
+  .masageh-card {
+    background: var(--ms-card-bg);
+    border: 1px solid var(--ms-card-border);
+    border-radius: 10px;
+    padding: 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  }
+
+  .masageh-card h4 {
+    margin: 0 0 8px 0;
+    color: var(--ms-accent);
+    font-size: 1rem;
+  }
+
+  .masageh-card p {
+    margin: 0;
+    font-size: 0.88rem;
+    color: var(--ms-text-muted);
+  }
+
+  .masageh-team {
+    columns: 2;
+    -webkit-columns: 2;
+    -moz-columns: 2;
+    column-gap: 32px;
+    padding-left: 20px;
+    font-size: 0.92rem;
+    margin-bottom: 28px;
+  }
+
+  @media (max-width: 640px) {
+    .masageh-team {
+      columns: 1;
+    }
+  }
+</style>
+
+<div class="masageh-wrapper">
   <!-- CABECERA DEL PROYECTO -->
   <div style="display: flex; align-items: center; gap: 28px; flex-wrap: wrap; background: linear-gradient(135deg, #f0f7ff 0%, #e0f2fe 100%); padding: 28px; border-radius: 14px; border: 1px solid #bae6fd; margin-bottom: 32px;">
     <div style="flex: 0 0 170px; text-align: center; margin: 0 auto;">
