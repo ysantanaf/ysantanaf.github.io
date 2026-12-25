@@ -1,5 +1,5 @@
 # Un texto simple vale para todos los idiomas; con es/en/fr se traduce.
-experience:
+postdoctoral experience:
   - when: {es: 2024–hoy, en: 2024–present, fr: Depuis 2024}
     what: {es: Distinguished Professor, en: Distinguished Professor, fr: Professeur distingué}
     where: GOB-IOCAG, ULPGC
@@ -12,12 +12,12 @@ experience:
   - when: 2017–2020
     what: {es: Postdoc / Ingeniero científico, en: Postdoc / Scientific Engineer, fr: Postdoctorat / Ingénieur scientifique}
     where: MEOM, CNRS–Université Grenoble Alpes
-  - when: 2012–2016
-    what: {es: PhD Fellow, en: PhD Fellow, fr: Doctorat}
-    where: IOCAG, ULPGC
-  - when: 2008–2009
-    what: {es: Assistant Researcher, en: Assistant Researcher, fr: Assistant de recherche}
-    where: Fisheries Research Services Marine Lab (Aberdeen)
+#  - when: 2012–2016
+#    what: {es: PhD Fellow, en: PhD Fellow, fr: Doctorat}
+#    where: IOCAG, ULPGC
+#  - when: 2008–2009
+#    what: {es: Assistant Researcher, en: Assistant Researcher, fr: Assistant de recherche}
+#    where: Fisheries Research Services Marine Lab (Aberdeen)
 education:
   - when: "2017"
     what: {es: PhD en Oceanografía, en: PhD in Oceanography, fr: Doctorat en océanographie}
