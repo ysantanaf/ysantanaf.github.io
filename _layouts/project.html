@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<p class="lead">{{ page.full_title }}</p>
+<div class="prose">
+{{ content }}
+</div>
+<h2>Datos del proyecto</h2>
+{% include project-facts.html project=page %}
+{% if page.links %}<div class="links">
+{% for l in page.links %}<a class="btn" href="{{ l.url }}">{{ l.title }}</a>
+{% endfor %}</div>{% endif %}
+{% if page.related %}<h2>Publicaciones sobre temas afines</h2>
+<ul class="pubs">
+{% for p in site.data.publications %}{% if p.doi != "" and page.related contains p.doi %}{% include publication.html pub=p year=true %}{% endif %}{% endfor %}
+</ul>{% endif %}
+<p><a href="{{ '/projects/' | relative_url }}">Volver a proyectos</a></p>

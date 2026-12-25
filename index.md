@@ -38,10 +38,10 @@ Antes de volver a Gran Canaria trabajé en CNRM–Météo-France (Toulouse, 2020
 
 <section>
 <h2>Proyecto actual</h2>
-{% assign p = site.data.projects | first %}
-<a class="card project" href="{{ '/projects/' | relative_url }}">
+{% assign p = site.projects | first %}
+<a class="card project" href="{{ p.url | relative_url }}">
 <strong class="name">{{ p.name }}</strong>
-<span>{{ p.title }}</span>
+<span>{{ p.full_title }}</span>
 <span class="meta">{{ p.role }}, {{ p.years }}. {{ p.funding }}.</span>
 </a>
 </section>

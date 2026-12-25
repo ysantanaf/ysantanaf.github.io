@@ -12,6 +12,13 @@ profiles:
   - {title: LinkedIn, url: "https://www.linkedin.com/in/yeray-santana-falc%C3%B3n-675953183/"}
 markdown: kramdown
 exclude: [README.md, CLAUDE.md, AGENTS.md]
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+defaults:
+  - scope: {path: "", type: projects}
+    values: {layout: project}
 nav:
   - {title: Inicio, url: /}
   - {title: Publicaciones, url: /publications/}
