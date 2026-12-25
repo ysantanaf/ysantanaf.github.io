@@ -25,7 +25,7 @@ MASAGEH estudia la actividad de meso y submesoscala en el corredor entre La Gome
   <div style="display: flex; align-items: center; gap: 28px; flex-wrap: wrap; background: linear-gradient(135deg, #f0f7ff 0%, #e0f2fe 100%); padding: 28px; border-radius: 14px; border: 1px solid #bae6fd; margin-bottom: 32px;">
     <div style="flex: 0 0 170px; text-align: center; margin: 0 auto;">
       <!-- Sustituye src por la ruta donde guardes el logo de MASAGEH -->
-      <img src="/assets/images/masageh-logo.png" alt="Logo del proyecto MASAGEH" style="width: 100%; max-width: 170px; border-radius: 50%; box-shadow: 0 4px 12px rgba(14, 116, 144, 0.15);">
+      <img src="/assets/images/masageh_logo.png" alt="Logo del proyecto MASAGEH" style="width: 100%; max-width: 170px; border-radius: 50%; box-shadow: 0 4px 12px rgba(14, 116, 144, 0.15);">
     </div>
     <div style="flex: 1; min-width: 280px;">
       <span style="display: inline-block; background-color: #0284c7; color: #ffffff; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.05em; padding: 4px 10px; border-radius: 20px; text-transform: uppercase; margin-bottom: 10px;">
@@ -48,10 +48,10 @@ MASAGEH estudia la actividad de meso y submesoscala en el corredor entre La Gome
     ¿Por qué estudiar el corredor La Gomera – El Hierro?
   </h3>
   <p>
-    El archipiélago canario actúa como un obstáculo natural frente al flujo hacia el suroeste de la Corriente de Canarias y los vientos alisios, generando el conocido <strong>Corredor de Remolinos de Canarias</strong>. Sin embargo, observaciones recientes han revelado un fenómeno singular en el canal de ~40–50 km que separa <strong>La Gomera y El Hierro</strong>: la formación de <strong>remolinos ciclónicos semi-estáticos</strong> (~25 km de diámetro) que quedan atrapados entre ambas islas durante semanas.
+    El archipiélago canario actúa como un obstáculo frente al flujo hacia el suroeste de la Corriente de Canarias y los vientos alisios, generando el conocido <strong>Corredor de Remolinos de Canarias</strong>. Observaciones recientes han revelado un fenómeno singular en el canal de ~40–50 km que separa <strong>La Gomera y El Hierro</strong>: la formación de <strong>remolinos ciclónicos semi-estáticos</strong> (~25 km de diámetro) que quedan atrapados entre ambas islas durante semanas.
   </p>
   <p>
-    A diferencia de los remolinos que se propagan hacia mar abierto, estas estructuras ancladas presentan un máximo profundo de clorofila anormalmente somero y tasas de producción primaria hasta <strong>dos órdenes de magnitud superiores</strong>, superando incluso al afloramiento costero africano.
+    A diferencia de los remolinos que se propagan hacia mar abierto, la estructura observada anclada entre La Gomera y El Hierro presentaba un máximo profundo de clorofila anormalmente somero y tasas de producción primaria hasta <strong>dos órdenes de magnitud superiores</strong>.
   </p>
 
   <!-- FIGURA 1: ÁREA DE ESTUDIO / REMOLINO GARAJONAY -->
@@ -59,14 +59,14 @@ MASAGEH estudia la actividad de meso y submesoscala en el corredor entre La Gome
     <!-- Sustituye src por la figura del mapa de clorofila / detección satelital (Diapositiva 4 o 14) -->
     <img src="/assets/images/masageh-study-area.png" alt="Mapa de clorofila superficial y transectos de muestreo entre La Gomera y El Hierro" style="width: 100%; max-width: 720px; border-radius: 6px;">
     <figcaption style="font-size: 0.88rem; color: #475569; margin-top: 10px; text-align: left;">
-      <strong>Figura 1.</strong> Concentración superficial de Clorofila-<em>a</em> en el corredor La Gomera – El Hierro mostrando el intenso afloramiento local asociado al remolino ciclónico semi-estático y el diseño de las secciones de muestreo con <em>glider</em>.
+      <strong>Figura 1.</strong> Temperatura superficial, concentración superficial de Clorofila-<em>a</em>, y vorticidad relativa en el corredor La Gomera – El Hierro mostrando el intenso afloramiento local asociado al remolino ciclónico semi-estático.
     </figcaption>
   </figure>
 
   <div style="background-color: #f8fafc; border-left: 4px solid #0284c7; padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 24px 0;">
     <strong style="color: #0c4a6e; display: block; margin-bottom: 4px;">Hipótesis Central</strong>
     <span style="font-size: 0.96rem;">
-      La interacción continua entre la Corriente de Canarias y la isla de La Gomera genera remolinos ciclónicos que quedan bloqueados por El Hierro. Este forzamiento continuo intensifica el bombeo de nutrientes hacia la zona eufótica, disparando la producción primaria. Al disiparse el remolino, la subducción de esta materia orgánica potencia la <strong>bomba biológica de carbono</strong> y su secuestro en profundidad.
+      Nuestra hipótesis es que la interacción continua entre la Corriente de Canarias y la isla de La Gomera genera remolinos ciclónicos que quedan bloqueados por El Hierro. Este forzamiento continuo intensifica el bombeo de nutrientes hacia la zona eufótica, disparando la producción primaria. Al disiparse el remolino, la subducción de esta materia orgánica potencia la <strong>bomba biológica de carbono</strong> y su secuestro en profundidad.
     </span>
   </div>
 
@@ -138,4 +138,9 @@ MASAGEH estudia la actividad de meso y submesoscala en el corredor entre La Gome
   <ul style="columns: 2; -webkit-columns: 2; -moz-columns: 2; column-gap: 32px; padding-left: 20px; font-size: 0.92rem; margin-bottom: 28px;">
     <li style="margin-bottom: 6px;"><strong>Yeray Santana-Falcón</strong> (PI, ULPGC) – Acoplamiento físico-biogeoquímico</li>
     <li style="margin-bottom: 6px;"><strong>Nauzet Hernández-Hernández</strong> (ULPGC) – Submesoescala y UVP6</li>
-
+    <li style="margin-bottom: 6px;"><strong>Bàrbara Barceló-Llull</strong> (IMEDEA) – Submesoescala y UVP6</li>
+    <li style="margin-bottom: 6px;"><strong>Laura Gómez-Navarro</strong> (ICM) – Submesoescala y UVP6</li>
+    <li style="margin-bottom: 6px;"><strong>Josep Coca Sáez</strong> (GRAFCAN) – Submesoescala y UVP6</li>
+    <li style="margin-bottom: 6px;"><strong>Rainer Kiko</strong> (GEOMAR) – Submesoescala y UVP6</li>
+    <li style="margin-bottom: 6px;"><strong>Sarah Berthet</strong> (CNRM-MétéoFrance) – Submesoescala y UVP6</li>
+    <li style="margin-bottom: 6px;"><strong>Pierre-Amaël Augier</strong> (IRD) – Submesoescala y UVP6</li>
