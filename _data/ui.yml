@@ -1,0 +1,142 @@
+# Textos fijos de la interfaz, en cada idioma.
+es:
+  name: Español
+  description: Oceanógrafo · Eventos extremos, cambio climático y meso/submesoscala
+  nav:
+    - {title: Inicio, url: /}
+    - {title: Publicaciones, url: /publications/}
+    - {title: Proyectos, url: /projects/}
+    - {title: CV, url: /cv/}
+  skip: Saltar al contenido
+  menu: Principal
+  language: Idioma
+  to_light: Cambiar a modo claro
+  to_dark: Cambiar a modo oscuro
+  email: Escribir un email
+  portrait: Retrato de Yeray Santana-Falcón
+  career: Trayectoria
+  full_cv: Ver el CV completo
+  news: Novedades
+  current_project: Proyecto actual
+  selected: Publicaciones destacadas
+  all_pubs: Ver todas las publicaciones
+  filter: Filtrar publicaciones
+  f_all: Todas
+  f_first: Primera autoría
+  f_review: En revisión
+  search_label: Buscar por título, autor o revista
+  search: Título, autor o revista
+  none: Ninguna publicación coincide. Prueba con otra palabra o elige «Todas».
+  one: publicación
+  many: publicaciones
+  status: {Under review: En revisión, Minor revisions: Revisiones menores}
+  view_project: Ver el proyecto
+  research: Líneas de trabajo
+  facts: Datos del proyecto
+  role: Papel
+  years: Periodo
+  funding: Financiación
+  reference: Referencia
+  budget: Presupuesto
+  team: Equipo
+  related: Publicaciones sobre temas afines
+  back: Volver a proyectos
+  download: Descargar CV (PDF)
+  experience: Experiencia
+  education: Formación
+  skills: Competencias
+  languages: Idiomas
+en:
+  name: English
+  description: Oceanographer · Extreme events, climate change and meso/submesoscale dynamics
+  nav:
+    - {title: Home, url: /}
+    - {title: Publications, url: /publications/}
+    - {title: Projects, url: /projects/}
+    - {title: CV, url: /cv/}
+  skip: Skip to content
+  menu: Main
+  language: Language
+  to_light: Switch to light mode
+  to_dark: Switch to dark mode
+  email: Send an email
+  portrait: Portrait of Yeray Santana-Falcón
+  career: Career
+  full_cv: See the full CV
+  news: News
+  current_project: Current project
+  selected: Selected publications
+  all_pubs: See all publications
+  filter: Filter publications
+  f_all: All
+  f_first: First author
+  f_review: Under review
+  search_label: Search by title, author or journal
+  search: Title, author or journal
+  none: No publications match. Try another word or choose “All”.
+  one: publication
+  many: publications
+  status: {Under review: Under review, Minor revisions: Minor revisions}
+  view_project: See the project
+  research: Research lines
+  facts: Project details
+  role: Role
+  years: Period
+  funding: Funding
+  reference: Reference
+  budget: Budget
+  team: Team
+  related: Publications on related topics
+  back: Back to projects
+  download: Download CV (PDF)
+  experience: Experience
+  education: Education
+  skills: Skills
+  languages: Languages
+fr:
+  name: Français
+  description: Océanographe · Événements extrêmes, changement climatique et méso/sub-mésoéchelle
+  nav:
+    - {title: Accueil, url: /}
+    - {title: Publications, url: /publications/}
+    - {title: Projets, url: /projects/}
+    - {title: CV, url: /cv/}
+  skip: Aller au contenu
+  menu: Principal
+  language: Langue
+  to_light: Passer en mode clair
+  to_dark: Passer en mode sombre
+  email: Envoyer un e-mail
+  portrait: Portrait de Yeray Santana-Falcón
+  career: Parcours
+  full_cv: Voir le CV complet
+  news: Actualités
+  current_project: Projet en cours
+  selected: Publications choisies
+  all_pubs: Voir toutes les publications
+  filter: Filtrer les publications
+  f_all: Toutes
+  f_first: Premier auteur
+  f_review: En évaluation
+  search_label: Rechercher par titre, auteur ou revue
+  search: Titre, auteur ou revue
+  none: Aucune publication ne correspond. Essayez un autre mot ou choisissez « Toutes ».
+  one: publication
+  many: publications
+  status: {Under review: En évaluation, Minor revisions: Révisions mineures}
+  view_project: Voir le projet
+  research: Axes de recherche
+  facts: Informations sur le projet
+  role: Rôle
+  years: Période
+  funding: Financement
+  reference: Référence
+  budget: Budget
+  team: Équipe
+  related: Publications sur des sujets proches
+  back: Retour aux projets
+  download: Télécharger le CV (PDF)
+  experience: Expérience
+  education: Formation
+  skills: Compétences
+  languages: Langues

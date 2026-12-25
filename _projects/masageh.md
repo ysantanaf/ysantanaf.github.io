@@ -11,7 +11,7 @@ team: N. Hernández-Hernández, L. Gómez-Navarro, B. Barceló-Llul, J. Coca-Sá
 reference:
 budget:
 links:
-  - {title: Ficha en accedaCRIS (ULPGC), url: "https://accedacris.ulpgc.es/handle/10553/178597"}
+  - {title: {es: Ficha en accedaCRIS (ULPGC), en: accedaCRIS record (ULPGC), fr: Fiche accedaCRIS (ULPGC)}, url: "https://accedacris.ulpgc.es/handle/10553/178597"}
 # DOI de publicaciones que ya estén en _data/publications.yml
 related:
   - 10.3389/fmars.2021.592703

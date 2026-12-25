@@ -38,6 +38,14 @@ a:hover{text-decoration-thickness:2px}
 .top nav a{display:flex;align-items:center;min-height:44px;color:var(--muted);text-decoration:none;transition:color .15s}
 .top nav a:hover{color:var(--text)}
 .top nav a[aria-current]{color:var(--text);font-weight:600;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:.45em}
+.lang{position:relative}
+.lang summary{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;font-size:.9rem;font-weight:600;cursor:pointer;list-style:none;transition:border-color .15s,color .15s}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary:hover,.lang[open] summary{border-color:var(--accent);color:var(--accent)}
+.lang ul{position:absolute;right:0;top:calc(100% + .5rem);z-index:3;margin:0;padding:.35rem;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+.lang li a{display:flex;align-items:center;min-height:44px;padding:0 1rem;border-radius:5px;color:var(--text);text-decoration:none}
+.lang li a:hover{background:var(--bg)}
+.lang li a[aria-current]{color:var(--accent);font-weight:600}
 .theme{display:none;width:44px;height:44px;padding:11px;border:1px solid var(--line);border-radius:50%;background:none;color:var(--text);cursor:pointer;transition:border-color .15s,color .15s}
 .js .theme{display:block}
 .theme:hover{border-color:var(--accent);color:var(--accent)}
@@ -59,6 +67,7 @@ main>h1{margin-bottom:2rem}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) 19rem;gap:clamp(2rem,6vw,5rem);align-items:center;padding-block:1rem 5rem}
 .intro{position:relative;z-index:1}
 .role{font:1.3rem/1.45 var(--serif);margin:1.1rem 0 1.4rem}
+.role p{margin:0;max-width:none}
 .role a{white-space:nowrap}
 .portrait{position:relative;aspect-ratio:1}
 .portrait img{position:relative;display:block;width:100%;height:100%;border-radius:50%;object-fit:cover}
@@ -127,14 +136,16 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   .split{grid-template-columns:1fr}
 }
 @media (max-width:40rem){
+  .top{gap:0 .5rem}
   .top nav{order:1;flex-basis:100%;justify-content:space-between;gap:.75rem}
   .role{font-size:1.15rem}
   .year{grid-template-columns:1fr}
   .year h2{position:static;margin:2rem 0 .75rem}
   .timeline div,.facts div{grid-template-columns:1fr}
 }
+@media (max-width:22rem){.brand{font-size:.9rem}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{
   :root,[data-theme]{--bg:#fff;--surface:#fff;--text:#000;--muted:#444;--line:#bbb;--accent:#000;color-scheme:light}
-  .top nav,.theme,.filters,.eddies,.btn{display:none!important}
+  .top nav,.lang,.theme,.filters,.eddies,.btn{display:none!important}
 }

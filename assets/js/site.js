@@ -6,7 +6,7 @@
   var meta = document.querySelector('meta[name="theme-color"]');
   function sync() {
     var light = root.dataset.theme === 'light';
-    toggle.setAttribute('aria-label', light ? 'Cambiar a modo oscuro' : 'Cambiar a modo claro');
+    toggle.setAttribute('aria-label', light ? toggle.dataset.dark : toggle.dataset.light);
     meta.content = light ? '#f4f8f9' : '#0f2130';
   }
   toggle.addEventListener('click', function () {
@@ -15,6 +15,13 @@
     sync();
   });
   sync();
+
+  // Menú de idioma: se cierra con Escape o al pulsar fuera
+  var menu = document.querySelector('.lang');
+  document.addEventListener('click', function (e) { if (!menu.contains(e.target)) menu.open = false; });
+  menu.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
+  });
 
   // Filtros de publicaciones
   var box = document.querySelector('.filters');
@@ -37,8 +44,8 @@
     document.querySelectorAll('.year').forEach(function (y) {
       y.hidden = !y.querySelector('.pub:not([hidden])');
     });
-    count.textContent = n === 0 ? 'Ninguna publicación coincide. Prueba con otra palabra o elige «Todas».'
-      : n + (n === 1 ? ' publicación' : ' publicaciones');
+    count.textContent = n === 0 ? count.dataset.none
+      : n + ' ' + (n === 1 ? count.dataset.one : count.dataset.many);
   }
   buttons.forEach(function (b) {
     b.addEventListener('click', function () {

@@ -1,17 +1,24 @@
 ---
 layout: default
 ---
-<p class="lead">{{ page.full_title }}</p>
-<div class="prose">
+{% include i18n.html %}
+{% for d in site.projects %}{% if d.lang == site.lang and d.slug == page.slug %}{% assign base = d %}{% endif %}{% endfor %}
+<p class="lead">{{ base.full_title }}</p>
 {{ content }}
-</div>
-<h2>Datos del proyecto</h2>
-{% include project-facts.html project=page %}
-{% if page.links %}<div class="links">
-{% for l in page.links %}<a class="btn" href="{{ l.url }}">{{ l.title }}</a>
+<h2>{{ t.facts }}</h2>
+<dl class="facts">
+<div><dt>{{ t.role }}</dt><dd>{{ page.role }}</dd></div>
+<div><dt>{{ t.years }}</dt><dd>{{ base.years }}</dd></div>
+<div><dt>{{ t.funding }}</dt><dd>{{ page.funding }}</dd></div>
+{% if base.reference %}<div><dt>{{ t.reference }}</dt><dd>{{ base.reference }}</dd></div>{% endif %}
+{% if base.budget %}<div><dt>{{ t.budget }}</dt><dd>{{ base.budget }}</dd></div>{% endif %}
+<div><dt>{{ t.team }}</dt><dd>{{ base.team }}</dd></div>
+</dl>
+{% if base.links %}<div class="links">
+{% for l in base.links %}<a class="btn" href="{{ l.url }}">{% include tr.html v=l.title %}</a>
 {% endfor %}</div>{% endif %}
-{% if page.related %}<h2>Publicaciones sobre temas afines</h2>
+{% if base.related %}<h2>{{ t.related }}</h2>
 <ul class="pubs">
-{% for p in site.data.publications %}{% if p.doi != "" and page.related contains p.doi %}{% include publication.html pub=p year=true %}{% endif %}{% endfor %}
+{% for p in site.data.publications %}{% if p.doi != "" and base.related contains p.doi %}{% include publication.html pub=p year=true %}{% endif %}{% endfor %}
 </ul>{% endif %}
-<p><a href="{{ '/projects/' | relative_url }}">Volver a proyectos</a></p>
+<p><a href="{{ pre | append: '/projects/' | relative_url }}">{{ t.back }}</a></p>

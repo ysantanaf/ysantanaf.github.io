@@ -1,0 +1,4 @@
+{%- comment -%} lang: idioma de la página. t: textos. pre: prefijo de URL ("", "/en", "/fr"). {%- endcomment -%}
+{%- assign lang = page.lang | default: site.lang -%}
+{%- assign t = site.data.ui[lang] -%}
+{%- capture pre -%}{%- if lang != site.lang -%}/{{ lang }}{%- endif -%}{%- endcapture -%}

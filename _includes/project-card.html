@@ -1,0 +1,9 @@
+{%- comment -%} base: proyecto en español. Si falta la traducción, se usa el original. {%- endcomment -%}
+{%- assign base = include.project -%}{%- assign p = base -%}
+{%- for d in site.projects -%}{%- if d.lang == lang and d.slug == base.slug -%}{%- assign p = d -%}{%- endif -%}{%- endfor -%}
+<a class="card project" href="{{ p.url | relative_url }}">
+<strong class="name">{{ base.name }}</strong>
+<span>{{ base.full_title }}</span>
+<span class="meta">{{ p.role }}, {{ base.years }}. {{ p.funding }}.</span>
+<span class="more">{{ t.view_project }}</span>
+</a>

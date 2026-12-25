@@ -1,8 +1,0 @@
-{% assign p = include.project %}<dl class="facts">
-<div><dt>Papel</dt><dd>{{ p.role }}</dd></div>
-<div><dt>Periodo</dt><dd>{{ p.years }}</dd></div>
-<div><dt>Financiación</dt><dd>{{ p.funding }}</dd></div>
-{% if p.reference %}<div><dt>Referencia</dt><dd>{{ p.reference }}</dd></div>{% endif %}
-{% if p.budget %}<div><dt>Presupuesto</dt><dd>{{ p.budget }}</dd></div>{% endif %}
-<div><dt>Equipo</dt><dd>{{ p.team }}</dd></div>
-</dl>

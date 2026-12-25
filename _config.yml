@@ -1,8 +1,8 @@
 title: Yeray Santana-Falcón
-description: Oceanógrafo · Eventos extremos, cambio climático y meso/submesoscala
 url: "https://ysantanaf.github.io"
 baseurl: ""
 lang: es
+languages: [es, en, fr]
 email: yeray.santana@ulpgc.es
 cv_pdf: /assets/pdf/CV_YeraySF_2026.pdf
 profiles:
@@ -17,10 +17,15 @@ collections:
     output: true
     permalink: /projects/:name/
 defaults:
+  - scope: {path: ""}
+    values: {lang: es}
   - scope: {path: "", type: projects}
     values: {layout: project}
-nav:
-  - {title: Inicio, url: /}
-  - {title: Publicaciones, url: /publications/}
-  - {title: Proyectos, url: /projects/}
-  - {title: CV, url: /cv/}
+  - scope: {path: en}
+    values: {lang: en}
+  - scope: {path: fr}
+    values: {lang: fr}
+  - scope: {path: _projects/en, type: projects}
+    values: {lang: en, permalink: "/en/projects/:name/"}
+  - scope: {path: _projects/fr, type: projects}
+    values: {lang: fr, permalink: "/fr/projects/:name/"}
