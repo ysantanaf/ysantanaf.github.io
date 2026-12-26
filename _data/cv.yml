@@ -1,5 +1,5 @@
 # Un texto simple vale para todos los idiomas; con es/en/fr se traduce.
-postdoctoral experience:
+experience:
   - when: {es: 2024–hoy, en: 2024–present, fr: Depuis 2024}
     what: {es: Distinguished Professor, en: Distinguished Professor, fr: Professeur distingué}
     where: GOB-IOCAG, ULPGC
