@@ -32,6 +32,7 @@ es:
   status: {Under review: En revisión, Minor revisions: Revisiones menores}
   view_project: Ver el proyecto
   research: Líneas de trabajo
+  full_title: Título completo
   facts: Datos del proyecto
   role: Papel
   years: Periodo
@@ -42,7 +43,7 @@ es:
   related: Publicaciones sobre temas afines
   back: Volver a proyectos
   download: Descargar CV (PDF)
-  experience: Experiencia
+  experience: Experiencia posdoctoral
   education: Formación
   skills: Competencias
   languages: Idiomas
@@ -78,7 +79,8 @@ en:
   many: publications
   status: {Under review: Under review, Minor revisions: Minor revisions}
   view_project: See the project
-  research: Research lines
+  research: Research areas
+  full_title: Full title
   facts: Project details
   role: Role
   years: Period
@@ -89,13 +91,13 @@ en:
   related: Publications on related topics
   back: Back to projects
   download: Download CV (PDF)
-  experience: Experience
+  experience: Postdoctoral experience
   education: Education
   skills: Skills
   languages: Languages
 fr:
   name: Français
-  description: Océanographe · Événements extrêmes, changement climatique et méso/sub-mésoéchelle
+  description: Océanographe · Événements extrêmes, changement climatique et méso/submésoéchelle
   nav:
     - {title: Accueil, url: /}
     - {title: Publications, url: /publications/}
@@ -112,20 +114,21 @@ fr:
   full_cv: Voir le CV complet
   news: Actualités
   current_project: Projet en cours
-  selected: Publications choisies
+  selected: Publications sélectionnées
   all_pubs: Voir toutes les publications
   filter: Filtrer les publications
   f_all: Toutes
   f_first: Premier auteur
-  f_review: En évaluation
+  f_review: En cours d'évaluation
   search_label: Rechercher par titre, auteur ou revue
   search: Titre, auteur ou revue
   none: Aucune publication ne correspond. Essayez un autre mot ou choisissez « Toutes ».
   one: publication
   many: publications
-  status: {Under review: En évaluation, Minor revisions: Révisions mineures}
+  status: {Under review: En cours d'évaluation, Minor revisions: Révisions mineures}
   view_project: Voir le projet
   research: Axes de recherche
+  full_title: Titre complet
   facts: Informations sur le projet
   role: Rôle
   years: Période
@@ -136,7 +139,7 @@ fr:
   related: Publications sur des sujets proches
   back: Retour aux projets
   download: Télécharger le CV (PDF)
-  experience: Expérience
+  experience: Expérience postdoctorale
   education: Formation
   skills: Compétences
   languages: Langues

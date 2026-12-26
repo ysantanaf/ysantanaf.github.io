@@ -3,16 +3,26 @@ layout: default
 ---
 {% include i18n.html %}
 {% for d in site.projects %}{% if d.lang == site.lang and d.slug == page.slug %}{% assign base = d %}{% endif %}{% endfor %}
-<p class="lead">{{ base.full_title }}</p>
+<header class="project-head{% if base.logo %} with-logo{% endif %}">
+<div>
+<h1>{{ page.title }}</h1>
+<p class="lead">{{ page.headline | default: base.full_title }}</p>
+{% if page.subtitle %}<p class="subtitle">{{ page.subtitle }}</p>{% endif %}
+</div>
+{% if base.logo %}<img src="{{ base.logo | relative_url }}" width="480" height="478" alt="">{% endif %}
+</header>
+<div class="project-body">
 {{ content }}
+</div>
 <h2>{{ t.facts }}</h2>
 <dl class="facts">
+{% if page.headline %}<div><dt>{{ t.full_title }}</dt><dd lang="en">{{ base.full_title }}</dd></div>{% endif %}
 <div><dt>{{ t.role }}</dt><dd>{{ page.role }}</dd></div>
 <div><dt>{{ t.years }}</dt><dd>{{ base.years }}</dd></div>
 <div><dt>{{ t.funding }}</dt><dd>{{ page.funding }}</dd></div>
 {% if base.reference %}<div><dt>{{ t.reference }}</dt><dd>{{ base.reference }}</dd></div>{% endif %}
 {% if base.budget %}<div><dt>{{ t.budget }}</dt><dd>{{ base.budget }}</dd></div>{% endif %}
-<div><dt>{{ t.team }}</dt><dd>{{ base.team }}</dd></div>
+{% if base.team %}<div><dt>{{ t.team }}</dt><dd>{{ base.team }}</dd></div>{% endif %}
 </dl>
 {% if base.links %}<div class="links">
 {% for l in base.links %}<a class="btn" href="{{ l.url }}">{% include tr.html v=l.title %}</a>
