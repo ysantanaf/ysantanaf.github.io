@@ -52,10 +52,10 @@ MASAGEH brings together an international consortium specialising in ocean dynami
 <ul class="team">
 <li><strong>Yeray Santana-Falcón</strong> (PI, ULPGC)<span>Physical–biogeochemical coupling</span></li>
 <li><strong>Nauzet Hernández-Hernández</strong> (ULPGC)<span>Submesoscale and UVP6</span></li>
-<li><strong>Bàrbara Barceló-Llull</strong> (IMEDEA)<span>Submesoscale and UVP6</span></li>
-<li><strong>Laura Gómez-Navarro</strong> (ICM)<span>Submesoscale and UVP6</span></li>
-<li><strong>Josep Coca Sáez</strong> (GRAFCAN)<span>Submesoscale and UVP6</span></li>
-<li><strong>Rainer Kiko</strong> (GEOMAR)<span>Submesoscale and UVP6</span></li>
-<li><strong>Sarah Berthet</strong> (CNRM-MétéoFrance)<span>Submesoscale and UVP6</span></li>
-<li><strong>Pierre-Amaël Augier</strong> (IRD)<span>Submesoscale and UVP6</span></li>
+<li><strong>Bàrbara Barceló-Llull</strong> (IMEDEA)<span>Meso- and submesoscale dynamics</span></li>
+<li><strong>Laura Gómez-Navarro</strong> (ICM)<span>Altimetry -- SWOT</span></li>
+<li><strong>Josep Coca Sáez</strong> (GRAFCAN)<span>Remote sensing</span></li>
+<li><strong>Rainer Kiko</strong> (GEOMAR)<span>Zooplankton dynamics and UVP6</span></li>
+<li><strong>Sarah Berthet</strong> (CNRM-MétéoFrance)<span>Biogeochemical modeling</span></li>
+<li><strong>Pierre-Amaël Augier</strong> (IRD)<span>Regional models</span></li>
 </ul>
