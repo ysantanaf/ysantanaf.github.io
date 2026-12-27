@@ -52,10 +52,10 @@ MASAGEH réunit un consortium international spécialisé dans la dynamique océa
 <ul class="team">
 <li><strong>Yeray Santana-Falcón</strong> (PI, ULPGC)<span>Couplage physique-biogéochimie</span></li>
 <li><strong>Nauzet Hernández-Hernández</strong> (ULPGC)<span>Submésoéchelle et UVP6</span></li>
-<li><strong>Bàrbara Barceló-Llull</strong> (IMEDEA)<span>Submésoéchelle et UVP6</span></li>
-<li><strong>Laura Gómez-Navarro</strong> (ICM)<span>Submésoéchelle et UVP6</span></li>
-<li><strong>Josep Coca Sáez</strong> (GRAFCAN)<span>Submésoéchelle et UVP6</span></li>
-<li><strong>Rainer Kiko</strong> (GEOMAR)<span>Submésoéchelle et UVP6</span></li>
-<li><strong>Sarah Berthet</strong> (CNRM-MétéoFrance)<span>Submésoéchelle et UVP6</span></li>
+<li><strong>Bàrbara Barceló-Llull</strong> (IMEDEA)<span>Méso et submésoéchelle</span></li>
+<li><strong>Laura Gómez-Navarro</strong> (ICM)<span>Altimétrie -- SWOT</span></li>
+<li><strong>Josep Coca Sáez</strong> (GRAFCAN)<span>Remote sensing</span></li>
+<li><strong>Rainer Kiko</strong> (GEOMAR)<span>Zooplancton et UVP6</span></li>
+<li><strong>Sarah Berthet</strong> (CNRM-MétéoFrance)<span> et UVP6</span></li>
 <li><strong>Pierre-Amaël Augier</strong> (IRD)<span>Submésoéchelle et UVP6</span></li>
 </ul>
