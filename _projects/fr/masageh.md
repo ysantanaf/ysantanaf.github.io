@@ -56,6 +56,6 @@ MASAGEH réunit un consortium international spécialisé dans la dynamique océa
 <li><strong>Laura Gómez-Navarro</strong> (ICM)<span>Altimétrie -- SWOT</span></li>
 <li><strong>Josep Coca Sáez</strong> (GRAFCAN)<span>Remote sensing</span></li>
 <li><strong>Rainer Kiko</strong> (GEOMAR)<span>Zooplancton et UVP6</span></li>
-<li><strong>Sarah Berthet</strong> (CNRM-MétéoFrance)<span> et UVP6</span></li>
-<li><strong>Pierre-Amaël Augier</strong> (IRD)<span>Submésoéchelle et UVP6</span></li>
+<li><strong>Sarah Berthet</strong> (CNRM-MétéoFrance)<span>modèles biogeochemie</span></li>
+<li><strong>Pierre-Amaël Augier</strong> (IRD)<span>Modèles régionaux</span></li>
 </ul>
