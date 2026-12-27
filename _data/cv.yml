@@ -1,7 +1,7 @@
 # Un texto simple vale para todos los idiomas; con es/en/fr se traduce.
 experience:
   - when: {es: 2024–hoy, en: 2024–present, fr: Depuis 2024}
-    what: {es: Distinguished Professor, en: Distinguished Professor, fr: Professeur distingué}
+    what: {es: Profesor Distinguido, en: Distinguished Professor, fr: Professeur distingué}
     where: GOB-IOCAG, ULPGC
   - when: 2022–2024
     what: {es: Advanced Researcher, en: Advanced Researcher, fr: Chercheur confirmé}
@@ -20,13 +20,13 @@ experience:
 #    where: Fisheries Research Services Marine Lab (Aberdeen)
 education:
   - when: "2017"
-    what: {es: PhD en Oceanografía, en: PhD in Oceanography, fr: Doctorat en océanographie}
+    what: {es: PhD en Oceanografía, en: PhD in Oceanography, fr: PhD en océanographie}
     where: ULPGC
   - when: "2012"
     what: {es: Máster en Oceanografía, en: Master's in Oceanography, fr: Master en océanographie}
     where: ULPGC
   - when: "2008"
-    what: {es: Licenciatura en Ciencias del Mar, en: Bachelor's degree (Licenciatura) in Marine Sciences, fr: Licenciatura en sciences de la mer}
+    what: {es: Licenciatura en Ciencias del Mar, en: Bachelor's degree (Licenciatura) in Marine Sciences, fr: Licence en sciences de la mer}
     where: ULPGC
   - when: "2006"
     what: Erasmus
