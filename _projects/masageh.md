@@ -66,10 +66,10 @@ MASAGEH reúne a un consorcio internacional especialista en dinámica oceánica,
 <ul class="team">
 <li><strong>Yeray Santana-Falcón</strong> (PI, ULPGC)<span>Acoplamiento físico-biogeoquímico</span></li>
 <li><strong>Nauzet Hernández-Hernández</strong> (ULPGC)<span>Submesoescala y UVP6</span></li>
-<li><strong>Bàrbara Barceló-Llull</strong> (IMEDEA)<span>Submesoescala y UVP6</span></li>
-<li><strong>Laura Gómez-Navarro</strong> (ICM)<span>Submesoescala y UVP6</span></li>
-<li><strong>Josep Coca Sáez</strong> (GRAFCAN)<span>Submesoescala y UVP6</span></li>
-<li><strong>Rainer Kiko</strong> (GEOMAR)<span>Submesoescala y UVP6</span></li>
+<li><strong>Bàrbara Barceló-Llull</strong> (IMEDEA)<span>Dinámica meso- y submesoescala</span></li>
+<li><strong>Laura Gómez-Navarro</strong> (ICM)<span>Altimetría -- SWOT</span></li>
+<li><strong>Josep Coca Sáez</strong> (GRAFCAN)<span>Sensores remotos</span></li>
+<li><strong>Rainer Kiko</strong> (GEOMAR)<span>Dinámica Zooplankton y UVP6</span></li>
 <li><strong>Sarah Berthet</strong> (CNRM-MétéoFrance)<span>Submesoescala y UVP6</span></li>
-<li><strong>Pierre-Amaël Augier</strong> (IRD)<span>Submesoescala y UVP6</span></li>
+<li><strong>Pierre-Amaël Augier</strong> (IRD)<span>Modelos regionales</span></li>
 </ul>
